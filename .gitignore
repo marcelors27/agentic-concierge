@@ -1,0 +1,34 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio / IDE metadata
+.vs/
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.sln.docstates
+.idea/
+*.sln.iml
+
+# Tooling caches
+.dotnet/
+.nuget/
+packages/
+*.nupkg
+
+# Logs and diagnostics
+*.log
+logs/
+
+# Environment and secrets
+.env
+.env.*
+appsettings.*.local.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db

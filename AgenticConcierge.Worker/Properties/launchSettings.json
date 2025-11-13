@@ -1,0 +1,26 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "AgenticConcierge.Worker": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    },
+    "AgenticConcierge.Worker (Debug)": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development",
+        "SuggestionScheduler__IntervalMinutes": "1",
+        "SuggestionScheduler__Enabled": "true",
+        "Database__ConnectionString": "Server=localhost;Port=3306;Database=tripevolved;User ID=agent;Password=agentpass;SslMode=None;",
+        "Telegram__ApiBaseUrl": "https://api.telegram.org",
+        "Telegram__BotName": "TripEvolved Concierge Dev",
+        "Telegram__BotUsername": "@tripevolved_bot_dev",
+        "Telegram__BotToken": "INSIRA_SEU_TOKEN_AQUI"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "exp-porto-culinary",
+    "destination": "Porto",
+    "title": "Tour gastronômico com harmonização de vinhos",
+    "description": "Visite casas familiares no centro histórico e prove pratos típicos acompanhados de vinhos selecionados.",
+    "tags": ["gastronomia", "vinho", "história"],
+    "estimatedCost": 180.0
+  },
+  {
+    "id": "exp-porto-douro",
+    "destination": "Porto",
+    "title": "Cruzeiro ao pôr do sol pelo Douro",
+    "description": "Passeio em barco tradicional rabelo com degustação de petiscos locais e música ao vivo.",
+    "tags": ["romântico", "panorâmico", "relax"],
+    "estimatedCost": 240.0
+  },
+  {
+    "id": "exp-lisboa-surf",
+    "destination": "Lisboa",
+    "title": "Aula particular de surf em Carcavelos",
+    "description": "Instrutor certificado, pranchas premium e fotógrafo dedicado para registrar a experiência.",
+    "tags": ["aventura", "mar", "esporte"],
+    "estimatedCost": 210.0
+  },
+  {
+    "id": "exp-lisboa-fado",
+    "destination": "Lisboa",
+    "title": "Noite de fado em Alfama",
+    "description": "Mesa reservada com menu de degustação e encontro com músicos locais após a apresentação.",
+    "tags": ["cultura", "musica", "noite"],
+    "estimatedCost": 150.0
+  },
+  {
+    "id": "exp-madrid-bike",
+    "destination": "Madrid",
+    "title": "Bike tour noturno pelos bairros modernos",
+    "description": "Conheça a cena contemporânea de Madrid com guia arquiteto e paradas em galerias de arte.",
+    "tags": ["arquitetura", "urbano", "bike"],
+    "estimatedCost": 130.0
+  }
+]
